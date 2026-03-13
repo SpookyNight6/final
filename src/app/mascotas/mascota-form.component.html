@@ -1,0 +1,18 @@
+<h2>Registrar Mascota</h2>
+
+<form (submit)="registrar()">
+<input placeholder="Nombre" [(ngModel)]="mascota.nombre" name="nombre">
+<input placeholder="Especie" [(ngModel)]="mascota.especie" name="especie">
+<input placeholder="Edad" [(ngModel)]="mascota.edad" name="edad">
+<input placeholder="Dueño" [(ngModel)]="mascota.duenio" name="duenio">
+
+<button type="submit">Guardar</button>
+</form>
+
+<h3>Mascotas registradas</h3>
+
+<ul>
+<li *ngFor="let m of mascotas">
+{{m.nombre}} - {{m.especie}} - {{m.edad}} años (Dueño: {{m.duenio}})
+</li>
+</ul>
